@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – Asterly</title>
+<meta name="description" content="Help with Asterly: contact, review reports, common questions and troubleshooting.">
+<link rel="canonical" href="https://mohamedsalahnassar.github.io/asterly-support/support.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Support – Asterly">
+<meta property="og:description" content="Help with Asterly: contact, review reports, common questions and troubleshooting.">
+<meta property="og:url" content="https://mohamedsalahnassar.github.io/asterly-support/support.html">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F3F4F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#090B10" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='6' y1='6' x2='58' y2='58' gradientUnits='userSpaceOnUse'%3E%3Cstop offset='0' stop-color='%234E5BF2'/%3E%3Cstop offset='.5' stop-color='%238B5CF6'/%3E%3Cstop offset='1' stop-color='%23E879F9'/%3E%3C/linearGradient%3E%3Cmask id='m' maskUnits='userSpaceOnUse' x='0' y='0' width='64' height='64'%3E%3Cg fill='%23fff'%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(45 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(90 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(135 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(180 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(225 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(270 32 32)'/%3E%3Cellipse cx='32' cy='17.5' rx='4.7' ry='14.5' transform='rotate(315 32 32)'/%3E%3C/g%3E%3C/mask%3E%3C/defs%3E%3Crect width='64' height='64' fill='url(%23g)' mask='url(%23m)'/%3E%3Cpolygon points='32.0,24.6 34.2,29.5 39.6,30.1 35.6,33.7 36.7,39.0 32.0,36.3 27.3,39.0 28.4,33.7 24.4,30.1 29.8,29.5' fill='%23FFB21E'/%3E%3C/svg%3E">
+<style>
+:root {
+  --violet: #6B5BFF;
+  --violet-text: #5546F0;
+  --on-violet: #FFFFFF;
+  --canvas: #F3F4F7;
+  --surface: #FFFFFF;
+  --ink: #0E1220;
+  --ink-2: #5A6275;
+  --line: rgba(14, 18, 32, .10);
+  --well: #ECEDF3;
+  --glow: rgba(139, 92, 246, .14);
+  --shadow: 0 1px 2px rgba(14, 18, 32, .04), 0 8px 24px rgba(14, 18, 32, .06);
+  --g1: #4E5BF2; --g2: #8B5CF6; --g3: #E879F9;
+  --serif: ui-serif, "New York", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --radius: 20px;
+  --gutter: 24px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --violet: #9B8CFF;
+    --violet-text: #9B8CFF;
+    --on-violet: #090B10;
+    --canvas: #090B10;
+    --surface: #12151C;
+    --ink: #F3F5FA;
+    --ink-2: #A1A9BC;
+    --line: rgba(243, 245, 250, .12);
+    --well: #1B1F29;
+    --glow: rgba(139, 92, 246, .22);
+    --shadow: none;
+  }
+}
+@media (max-width: 600px) { :root { --gutter: 16px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font: 17px/1.6 var(--sans);
+}
+img, svg { display: block; max-width: 100%; }
+a { color: var(--violet-text); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--violet); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 3.75rem); }
+h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.25rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1em; }
+ul { margin: 0 0 1em; padding-left: 1.25em; }
+li + li { margin-top: .35em; }
+
+.wrap { width: 100%; max-width: 1080px; margin: 0 auto; padding-left: var(--gutter); padding-right: var(--gutter); }
+.skip { position: absolute; left: -9999px; top: 8px; background: var(--surface); color: var(--ink); padding: 8px 12px; border-radius: 8px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+.site-header { padding: 18px 0; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--serif); font-weight: 600; font-size: 1.35rem; }
+.brand svg { width: 32px; height: 32px; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
+.site-nav li + li { margin-top: 0; }
+.site-nav a { color: var(--ink-2); text-decoration: none; font-weight: 500; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
+
+.kicker { display: block; font: 600 .8rem/1.4 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--violet-text); margin-bottom: .6em; }
+.lede { font-size: 1.15rem; color: var(--ink-2); max-width: 36em; }
+.muted { color: var(--ink-2); }
+.small { font-size: .9rem; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border-radius: 999px; background: var(--violet); color: var(--on-violet); font-weight: 600; text-decoration: none; }
+.btn:hover { filter: brightness(1.06); text-decoration: none; }
+
+.hero { padding: 40px 0 64px; background: radial-gradient(60% 60% at 85% 10%, var(--glow), transparent 70%); }
+.hero .wrap { display: grid; gap: 40px; align-items: center; }
+@media (min-width: 900px) { .hero .wrap { grid-template-columns: 1.1fr .9fr; gap: 56px; } }
+.hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 8px; }
+
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+.accent { position: relative; overflow: hidden; }
+.accent::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, var(--g1), var(--g2), var(--g3)); }
+
+.demo { margin: 0; }
+.demo-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.demo-icon { flex: none; width: 48px; height: 48px; border-radius: 11px; display: grid; place-items: center; background: #0F766E; color: #FFFFFF; font: 700 1.3rem/1 var(--sans); }
+.demo-name { margin: 0; font-weight: 600; }
+.demo-meta { margin: 0; font-size: .9rem; color: var(--ink-2); }
+.demo-score { margin: 0; font: 600 3rem/1 var(--serif); }
+.demo-score span { font: 400 1rem/1 var(--sans); color: var(--ink-2); }
+.demo-delta { margin: 6px 0 18px; font-weight: 600; }
+.bars { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 6px; }
+.bars li { display: grid; grid-template-columns: 4.2em 1fr 3em; align-items: center; gap: 10px; margin: 0; font-size: .9rem; }
+.bar { height: 8px; border-radius: 999px; background: var(--well); overflow: hidden; }
+.bar span { display: block; height: 100%; border-radius: 999px; background: var(--violet); }
+.bar-value { text-align: right; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.verdict { margin: 0; font-size: .95rem; }
+.chip { display: inline-block; padding: 2px 10px; margin-right: 6px; border-radius: 999px; border: 1px solid var(--violet); color: var(--violet-text); font-weight: 600; font-size: .85rem; }
+.demo figcaption { margin-top: 10px; font-size: .85rem; color: var(--ink-2); }
+
+.section { padding: 64px 0; }
+@media (max-width: 600px) { .section { padding: 48px 0; } .hero { padding-bottom: 48px; } }
+.section-head { max-width: 40em; margin-bottom: 28px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
+.grid .card h3 { margin-bottom: .4em; }
+.grid .card p { margin: 0; color: var(--ink-2); }
+.split { display: grid; gap: 24px; }
+@media (min-width: 900px) { .split { grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; } }
+.checks { list-style: none; padding: 0; }
+.checks li { position: relative; padding-left: 28px; }
+.checks li::before { content: ""; position: absolute; left: 0; top: .45em; width: 14px; height: 14px; border-radius: 50%; background: linear-gradient(135deg, var(--g1), var(--g2)); }
+
+.cta { text-align: center; }
+.cta .card { padding: 40px 24px; }
+
+.site-footer { padding: 40px 0 56px; border-top: 1px solid var(--line); font-size: .92rem; color: var(--ink-2); }
+.site-footer .wrap { display: grid; gap: 16px; }
+.site-footer ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; flex-wrap: wrap; }
+.site-footer li + li { margin-top: 0; }
+.site-footer p { margin: 0; }
+.page { padding: 32px 0 64px; }
+.doc { max-width: 46em; }
+.doc h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem); }
+.doc h2 { font-size: 1.5rem; margin-top: 2em; scroll-margin-top: 16px; }
+.doc h3 { font-size: 1.15rem; margin-top: 1.6em; scroll-margin-top: 16px; }
+.contact { margin: 24px 0 8px; }
+.contact h2 { margin-top: 0; }
+.contact .btn { margin: 4px 0 16px; overflow-wrap: anywhere; }
+.toc { margin: 24px 0 0; }
+.toc h2 { font-size: 1.1rem; margin: 0 0 .5em; }
+.toc ul { margin: 0; padding-left: 1.2em; }
+.trouble dt { font-weight: 600; margin-top: 1.2em; }
+.trouble dd { margin: .3em 0 0; color: var(--ink-2); }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Asterly home">
+      <svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="aster-g" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#4E5BF2"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#E879F9"/></linearGradient><mask id="aster-m" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64"><g fill="#fff"><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(45 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(90 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(135 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(180 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(225 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(270 32 32)"/><ellipse cx="32" cy="17.5" rx="4.7" ry="14.5" transform="rotate(315 32 32)"/></g></mask></defs><rect width="64" height="64" fill="url(#aster-g)" mask="url(#aster-m)"/><polygon points="32.0,24.6 34.2,29.5 39.6,30.1 35.6,33.7 36.7,39.0 32.0,36.3 27.3,39.0 28.4,33.7 24.4,30.1 29.8,29.5" fill="#FFB21E"/>
+      </svg>
+      <span>Asterly</span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="./#features">Features</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="support.html" aria-current="page">Support</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="page">
+  <div class="wrap">
+    <article class="doc">
+      <h1>Support</h1>
+      <p class="lede">Help with Asterly, the app that follows ratings, reviews and releases on the App Store.</p>
+
+      <section class="card contact accent" aria-labelledby="contact">
+        <h2 id="contact">Contact</h2>
+        <p>Email us with a question, a problem or a review report.</p>
+        <a class="btn" href="mailto:mohsalahnassar@gmail.com?subject=Asterly%20support">Email support</a>
+        <p class="muted small">Or write to <a href="mailto:mohsalahnassar@gmail.com?subject=Asterly%20support">mohsalahnassar@gmail.com</a>.</p>
+        <p class="muted small">For a problem, include your Asterly version (at the bottom of Settings), your iOS version and device, the app and country, and what happened.</p>
+        <p class="muted small">To report a review, use Report review… in the app, or <a href="mailto:mohsalahnassar@gmail.com?subject=Report%20a%20review&amp;body=App%20name%20or%20App%20Store%20ID%3A%0D%0ACountry%3A%0D%0AReview%20ID%20%28if%20known%29%3A%0D%0AReason%3A%0D%0A">start a report by email</a>. Please don't send passwords or personal information we don't need.</p>
+      </section>
+
+      <nav class="card toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">Questions</h2>
+        <ul>
+          <li><a href="#rating-difference">Why is the store rating different from the written-review score?</a></li>
+          <li><a href="#history">Why is the history limited?</a></li>
+          <li><a href="#missing-data">What do the star breakdown and app tiles show, and where are developer replies?</a></li>
+          <li><a href="#countries">How do I read reviews from other countries?</a></li>
+          <li><a href="#competitors">How are competitors compared?</a></li>
+          <li><a href="#apple-intelligence">Do I need Apple Intelligence?</a></li>
+          <li><a href="#background-refresh">When does background refresh run?</a></li>
+          <li><a href="#notifications">How do notifications work?</a></li>
+          <li><a href="#hide-report">How do I hide or report a review?</a></li>
+          <li><a href="#delete-data">How do I delete my data?</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+        </ul>
+      </nav>
+
+      <h2 id="faq">Frequently asked questions</h2>
+
+      <h3 id="rating-difference">Why is the store rating different from the written-review score?</h3>
+      <p>They measure different things.</p>
+      <ul>
+        <li>The <strong>store rating</strong> is the rating the App Store publishes for that country. It includes people who tap a star and write nothing.</li>
+        <li>The <strong>written-review score</strong> is the average stars of the written reviews Asterly collected, month by month. People often write when something went wrong, so it can be lower and can move faster.</li>
+      </ul>
+
+      <h3 id="history">Why is the history limited?</h3>
+      <p>Apple's reviews feed holds at most the 500 newest written reviews for each app and country. For a busy app, that may cover only a few days. Asterly adds new reviews each time it refreshes and keeps up to 5,000 per app, so its history grows while you follow the app.</p>
+      <p>Rating history starts when you add the app. The Releases tab lists the current version, the versions Asterly saw while following the app and the versions that reviews name, with estimated dates marked. It isn't a complete version history. New reviews can take a day or two to appear in the feed.</p>
+
+      <h3 id="missing-data">What do the star breakdown and app tiles show, and where are developer replies?</h3>
+      <p>Asterly reads Apple's iTunes Search and Lookup services and the customer-reviews RSS feed. They don't include developers' replies or a star breakdown of all ratings, and Asterly doesn't read App Store web pages to get them.</p>
+      <p>The star breakdown in Asterly counts only the written reviews it collected. Treat it as a sample: it won't add up to the store rating.</p>
+      <p>Asterly also doesn't download other developers' app icons. It draws a letter tile on your device for each app.</p>
+
+      <h3 id="countries">How do I read reviews from other countries?</h3>
+      <p>Ratings and reviews are separate for each App Store country. Choose the country on the Search screen before you add an app. You can add competitors from other countries.</p>
+      <p>To look at written reviews across countries:</p>
+      <ol>
+        <li>Open an app and find Review activity on the Summary tab.</li>
+        <li>Open the country menu and choose All countries.</li>
+        <li>Keep Selected markets and tap Choose markets to pick them, or switch to All countries.</li>
+        <li>Tap the Read button. Nothing is read until you do.</li>
+      </ol>
+      <p>The first read takes at most the 50 newest written reviews from each country. Where there are more, Read deeper goes further, up to the feed's limit of 500. Asterly tells you which countries couldn't be read, so "worldwide" means the countries it read and not every review ever written. Results are kept for up to 24 hours while Asterly stays open, and you can read the same markets again after about an hour.</p>
+
+      <h3 id="competitors">How are competitors compared?</h3>
+      <p>Competitors are listed alphabetically beside your app, each with the published rating from its own App Store country. Asterly doesn't rank apps. It reads competitors' ratings and release notes, not their reviews.</p>
+
+      <h3 id="apple-intelligence">Do I need Apple Intelligence?</h3>
+      <p>No. With Apple Intelligence, Asterly uses Apple's on-device model to tag reviews, group complaints, write summaries and condense competitor release notes. It needs:</p>
+      <ul>
+        <li>an iPhone or iPad that supports Apple Intelligence (see <a href="https://support.apple.com/en-us/121115">Apple's requirements</a>);</li>
+        <li>Apple Intelligence turned on in iOS Settings;</li>
+        <li>the on-device model to have finished downloading, which can take a while.</li>
+      </ul>
+      <p>Without it, Asterly uses keyword analysis on your device. Issue titles and summaries are simpler; the rest works the same. Either way, automated analysis can be wrong, so read the reviews behind it.</p>
+
+      <h3 id="background-refresh">When does background refresh run?</h3>
+      <p>iOS decides. The interval you pick in Settings is the earliest time, not a schedule. Asterly also refreshes when you open it if an app's data is more than 30 minutes old, and you can refresh at any time with Settings › Refresh all apps now.</p>
+      <p>Background refresh needs iOS Settings › General › Background App Refresh to be on for Asterly. If you swipe Asterly away in the app switcher, iOS usually doesn't refresh it until you open it again.</p>
+
+      <h3 id="notifications">How do notifications work?</h3>
+      <p>After each refresh, Asterly compares the new data with the last refresh and adds what changed to the Insights inbox. If you allowed notifications, it also shows one on your device. There is no notification server.</p>
+      <p>Asterly can tell you when a rating moves past your threshold, a new version ships, a competitor releases a version, the monthly review trend changes, or a new issue appears or spikes. Alerts for reviews about money or security are off by default.</p>
+      <p>Choose what each app sends from its ••• menu › Notifications.</p>
+
+      <h3 id="hide-report">How do I hide or report a review?</h3>
+      <ul>
+        <li><strong>Hide:</strong> touch and hold a review, then choose Hide review. You can also hide all reviews by the same nickname for that app.</li>
+        <li><strong>Restore:</strong> go to Settings › Hidden reviews, then swipe a review and tap Show, or tap Show all.</li>
+        <li><strong>Report:</strong> touch and hold a review, then choose Report review…. Your email app opens with a report to us. Nothing is sent until you send it.</li>
+        <li><strong>Crude language:</strong> Asterly masks profanity by default. Change this in Settings › Mask profanity in reviews.</li>
+      </ul>
+      <p>The report is filled in with the app, country, review ID, nickname, date and review text. You can edit it first; the app, country and review ID are enough. If no email app opens, choose Copy report and paste it into any email service.</p>
+      <p>Hiding or reporting a review in Asterly doesn't remove it from the App Store. To report it to Apple, use the App Store.</p>
+
+      <h3 id="delete-data">How do I delete my data?</h3>
+      <p>Settings › Delete all data removes every app you follow with its reviews, analysis and insights. Your preferences stay. Deleting the Asterly app removes everything from the device. See <a href="privacy.html#delete">Deleting your data</a> in the privacy policy.</p>
+
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <dl class="trouble">
+        <dt>An offline notice, or a refresh that fails</dt>
+        <dd>Check your connection. Asterly keeps showing what it saved at the last refresh. Apple sometimes limits requests for a short time, so try again in a few minutes.</dd>
+
+        <dt>An app shows few or no reviews</dt>
+        <dd>The app may have few written reviews in that country, or Apple's reviews feed may be empty for a while. Asterly tries again on later refreshes.</dd>
+
+        <dt>Issues and summaries look basic</dt>
+        <dd>Asterly is using keyword analysis because Apple Intelligence is off, not supported, still downloading or didn't respond. See <a href="#apple-intelligence">Do I need Apple Intelligence?</a></dd>
+
+        <dt>No notifications</dt>
+        <dd>Check iOS Settings › Notifications › Asterly, any Focus that is on, and the app's own ••• menu › Notifications. Then use Settings › Send a test notification in Asterly.</dd>
+
+        <dt>Reviews don't translate</dt>
+        <dd>Check that English is selected on the Reviews tab. iOS may need to download the language first, with an internet connection. Apple's on-device translation doesn't support every language.</dd>
+
+        <dt>The first refresh is slow</dt>
+        <dd>The first refresh can collect hundreds of reviews and then analyze them on your device. Keep Asterly open until it finishes.</dd>
+      </dl>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="./">Asterly</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="mailto:mohsalahnassar@gmail.com?subject=Asterly%20support">mohsalahnassar@gmail.com</a></li>
+      </ul>
+    </nav>
+    <p>© 2026 Mohamed Salah Nassar</p>
+    <p>Asterly is an independent app. It is not affiliated with, endorsed by or sponsored by Apple. Apple, App Store, Apple Intelligence, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App names and reviews shown in Asterly belong to their owners.</p>
+  </div>
+</footer>
+</body>
+</html>
