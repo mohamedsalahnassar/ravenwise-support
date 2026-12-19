@@ -238,7 +238,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p>Ravenwise saves the following in its private storage on your iPhone or iPad:</p>
       <ul>
         <li><strong>Your watchlist:</strong> the apps you follow and their competitors, with the App Store country for each.</li>
-        <li><strong>Public App Store data for those apps:</strong> names, developers, ratings, rating counts, versions, release notes and links to app icons. Ravenwise saves the icon links but doesn't download the icons; it draws a letter tile instead.</li>
+        <li><strong>Public App Store data for those apps:</strong> names, developers, ratings, rating counts, versions, release notes and links to app icons. Ravenwise saves the icon links, downloads the icons to show them, and saves a colour taken from the icon of each app you follow.</li>
         <li><strong>Written reviews:</strong> up to 5,000 per app, with the review ID, country, stars, title, text, date, app version, vote count and the reviewer's public nickname.</li>
         <li><strong>Results of the analysis:</strong> detected language, tags, issues, summaries, star counts, versions named in reviews, condensed release notes, translations and the insights in your inbox.</li>
         <li><strong>Dates and times:</strong> when you added an app, when Ravenwise last refreshed and analyzed it, when it took each rating reading and when it first saw a version. Ravenwise uses these for charts, for change alerts and to decide when to refresh. Rating readings are kept for up to 400 days.</li>
@@ -249,13 +249,14 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p>Ravenwise doesn't sync this data to iCloud or anywhere else. Like other app data, it can be part of your device backups if you have them turned on. Your backup settings and Apple's terms control those backups.</p>
 
       <h2 id="network">4. Requests to Apple</h2>
-      <p>To get store data, Ravenwise connects directly from your device to <strong>itunes.apple.com</strong>:</p>
+      <p>To get store data, Ravenwise connects directly from your device to Apple's servers:</p>
       <ul>
-        <li>the iTunes Search and Lookup services, to find apps and read their details;</li>
-        <li>the customer-reviews RSS feed, to read recent written reviews.</li>
+        <li>the iTunes Search and Lookup services at <strong>itunes.apple.com</strong>, to find apps and read their details;</li>
+        <li>the customer-reviews RSS feed at <strong>itunes.apple.com</strong>, to read recent written reviews;</li>
+        <li>Apple's image servers (<strong>mzstatic.com</strong>), to download the icons of the apps shown on screen.</li>
       </ul>
-      <p>Ravenwise doesn't read App Store web pages and doesn't download other developers' app icons.</p>
-      <p>The requests contain what is needed to answer them: the words you type in Search, App Store app IDs and App Store country codes. They also name Ravenwise, its version and your main iOS version. Like any internet connection, they reveal your IP address and the time of the request. Ravenwise doesn't add your name, an account, or an advertising or device identifier.</p>
+      <p>Ravenwise doesn't read App Store web pages.</p>
+      <p>The requests contain what is needed to answer them: the words you type in Search, App Store app IDs, App Store country codes and, for icons, the image address. They also name Ravenwise, its version and your main iOS version. Like any internet connection, they reveal your IP address and the time of the request. Ravenwise doesn't add your name, an account, or an advertising or device identifier.</p>
       <p>Requests happen when you search, when you add or refresh an app, when you open Ravenwise after a while, and during background refresh. Reviews from other markets are requested only when you tap to read them; Ravenwise then sends at least one request for each country you chose, which can be every country on the list.</p>
       <p>Apple receives these requests and handles them under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We don't receive them and can't see Apple's records of them. All of them use HTTPS.</p>
       <p>If you open a link from Ravenwise, such as an app's App Store listing or this website, it opens outside Ravenwise and that service's own terms apply.</p>
