@@ -208,6 +208,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
           <li><a href="#rating-difference">Why is the store rating different from the written-review score?</a></li>
           <li><a href="#history">Why is the history limited?</a></li>
           <li><a href="#missing-data">What do the star breakdown and app tiles show, and why are there no developer replies?</a></li>
+          <li><a href="#replies">How do I answer reviews?</a></li>
           <li><a href="#countries">How do I read reviews from other countries?</a></li>
           <li><a href="#competitors">How are competitors compared?</a></li>
           <li><a href="#apple-intelligence">Do I need Apple Intelligence?</a></li>
@@ -233,9 +234,13 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p>Rating history starts when you add the app. The Releases tab lists the current version, the versions Ravenwise saw while following the app and the versions that reviews name, with estimated dates marked. It isn't a complete version history. New reviews can take a day or two to appear in the feed.</p>
 
       <h3 id="missing-data">What do the star breakdown and app tiles show, and why are there no developer replies?</h3>
-      <p>Ravenwise reads Apple's iTunes Search and Lookup services and the customer-reviews RSS feed. They don't include developers' replies or a star breakdown of all ratings, and Ravenwise doesn't read App Store web pages to get them.</p>
+      <p>Ravenwise reads Apple's iTunes Search and Lookup services and the customer-reviews RSS feed. They don't include developers' replies or a star breakdown of all ratings, and Ravenwise doesn't read App Store web pages to get them. For your own apps, a developer key adds replies: see <a href="#replies">How do I answer reviews?</a></p>
       <p>The star breakdown in Ravenwise counts only the written reviews it collected. Treat it as a sample: it won't add up to the store rating.</p>
       <p>Ravenwise shows each app's initials. It doesn't download app icons, which belong to their developers.</p>
+
+      <h3 id="replies">How do I answer reviews?</h3>
+      <p>You need Ravenwise 1.1 or later. Go to Settings › Developer accounts and add a key from your own account. For the App Store, create a key with the Customer Support role in App Store Connect under Users and Access › Integrations. For Google Play, create a service account in Google Cloud and allow it to reply to reviews in Play Console. Then open your app, go to Reviews and tap Replies.</p>
+      <p>Nothing is published until you approve it. A reply can take up to a day to appear in the store. Google shares only reviews with text from the last seven days. To try it without a key, use Settings › Try with sample data.</p>
 
       <h3 id="countries">How do I read reviews from other countries?</h3>
       <p>Ratings and reviews are separate for each App Store country. Choose the country on the Search screen before you add an app. You can add competitors from other countries.</p>

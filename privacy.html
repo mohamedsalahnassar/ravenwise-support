@@ -191,7 +191,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
   <div class="wrap">
     <article class="doc">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective <time datetime="2026-12-26">26 December 2026</time></p>
+      <p class="meta">Effective <time datetime="2026-12-28">28 December 2026</time>. Developer accounts and iCloud sync are in Ravenwise 1.1 and later.</p>
       <p>Ravenwise is an app for iPhone, iPad and Mac that follows apps on the App Store. It is made by Mohamed Salah Nassar ("we", "us"). This policy explains what happens to information when you use Ravenwise, visit this website or email us.</p>
 
       <section class="card summary" aria-labelledby="short">
@@ -211,7 +211,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
           <li><a href="#who">Who is responsible</a></li>
           <li><a href="#collect">What we collect</a></li>
           <li><a href="#device">What stays on your device</a></li>
-          <li><a href="#network">Requests to Apple</a></li>
+          <li><a href="#network">Requests to Apple and Google</a></li>
           <li><a href="#ai">On-device analysis</a></li>
           <li><a href="#translation">Translation</a></li>
           <li><a href="#notifications">Notifications and background refresh</a></li>
@@ -247,15 +247,18 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p><strong>Reviews from other markets.</strong> When you tap to read selected markets or all countries, the results are kept in memory only. They are dropped after 24 hours, when you close the app completely, or sooner if you read many apps.</p>
       <p><strong>Temporary network files.</strong> Like most apps, Ravenwise uses iOS's standard networking, which may keep temporary copies of Apple's responses, and any cookies Apple's servers set, in the app's storage.</p>
       <p><strong>Widgets and reports.</strong> Ravenwise saves a small summary of your watchlist, such as names, ratings and the latest insight, in a folder on your device that only the app and its widgets can read. When you share a report, Ravenwise creates an image or PDF on your device, and it goes only where you send it.</p>
-      <p>Ravenwise doesn't sync this data to iCloud or anywhere else. Like other app data, it can be part of your device backups if you have them turned on. Your backup settings and Apple's terms control those backups.</p>
+      <p><strong>Developer accounts (optional).</strong> If you add a key from App Store Connect or Google Cloud, Ravenwise keeps it in this device's Keychain. The key isn't synced and is never sent to us. Reviews of your own apps that Ravenwise reads with the key, and your replies, are saved with the other reviews on your device.</p>
+      <p><strong>iCloud sync (optional, off until you turn it on).</strong> Your own iCloud carries the apps you follow, their competitors, your rating goals, the issues you marked as fixed or ignored, and each app's notification choices to your other devices. Reviews and developer keys are not included. Apple stores this for you under its own terms, and we can't see it. An app you remove is also removed on your other devices that sync. Turning sync off leaves the copy in your iCloud.</p>
+      <p>Otherwise Ravenwise doesn't sync this data anywhere. Like other app data, it can be part of your device backups if you have them turned on. Your backup settings and Apple's terms control those backups.</p>
 
-      <h2 id="network">4. Requests to Apple</h2>
+      <h2 id="network">4. Requests to Apple and Google</h2>
       <p>To get store data, Ravenwise connects directly from your device to Apple's servers:</p>
       <ul>
         <li>the iTunes Search and Lookup services at <strong>itunes.apple.com</strong>, to find apps and read their details;</li>
         <li>the customer-reviews RSS feed at <strong>itunes.apple.com</strong>, to read recent written reviews;</li>
       </ul>
       <p>Ravenwise doesn't read App Store web pages.</p>
+      <p><strong>Only if you add a developer key,</strong> Ravenwise also connects to the App Store Connect API at <strong>api.appstoreconnect.apple.com</strong>, or to Google at <strong>oauth2.googleapis.com</strong> and <strong>androidpublisher.googleapis.com</strong>. It sends a short-lived sign-in token made with your key, your app's ID and, when you publish one, your reply. Published replies are public. Google handles these requests under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
       <p>The requests contain what is needed to answer them: the words you type in Search, App Store app IDs and App Store country codes. They also name Ravenwise, its version and your main iOS version. Like any internet connection, they reveal your IP address and the time of the request. Ravenwise doesn't add your name, an account, or an advertising or device identifier.</p>
       <p>Requests happen when you search, when you add or refresh an app, when you open Ravenwise after a while, and during background refresh. Reviews from other markets are requested only when you tap to read them; Ravenwise then sends at least one request for each country you chose, which can be every country on the list.</p>
       <p>Apple receives these requests and handles them under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We don't receive them and can't see Apple's records of them. All of them use HTTPS.</p>
@@ -270,7 +273,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
 
       <h2 id="notifications">7. Notifications and background refresh</h2>
       <p>Ravenwise's notifications are local: the app creates them on your device after it refreshes the apps you follow. There is no push notification server, and we receive nothing about your notifications. They are optional. You can turn them off in the Settings app (System Settings on a Mac), or choose which ones each app sends inside Ravenwise.</p>
-      <p>If Background App Refresh is on, iOS may wake Ravenwise to refresh the apps you follow. Those refreshes make the requests to Apple described in <a href="#network">section 4</a>.</p>
+      <p>If Background App Refresh is on, iOS may wake Ravenwise to refresh the apps you follow. Those refreshes make the requests described in <a href="#network">section 4</a>.</p>
 
       <h2 id="email">8. Emails you send us</h2>
       <p>The contact links and "Report review…" open your email app with a message addressed to us. Nothing is sent until you send it.</p>
@@ -298,7 +301,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <h2 id="delete">13. Deleting your data</h2>
       <ul>
         <li><strong>One app:</strong> remove it from your watchlist. Its reviews, insights and competitors are deleted too.</li>
-        <li><strong>All apps:</strong> in Ravenwise, go to Settings › Delete all data. This removes every app you follow and what Ravenwise saved about it, including reviews, analysis, insights and hidden reviews. It also drops the worldwide reviews held in memory and clears the cached copies of Apple's responses. Your preferences and any cookies Apple's servers set stay. If Ravenwise ever had to set aside saved data it couldn't open, that copy stays too.</li>
+        <li><strong>All apps:</strong> in Ravenwise, go to Settings › Delete all data. This removes every app you follow and what Ravenwise saved about it, including reviews, analysis, insights and hidden reviews. It also drops the worldwide reviews held in memory and clears the cached copies of Apple's responses. Developer keys are deleted, and if iCloud sync is on, the apps leave your other devices too. Your preferences and any cookies Apple's servers set stay. If Ravenwise ever had to set aside saved data it couldn't open, that copy stays too.</li>
         <li><strong>Everything:</strong> delete the Ravenwise app. iOS removes all of its data from the device. Copies in older device backups go away when those backups are replaced or deleted.</li>
         <li><strong>Emails you sent us:</strong> write to us and ask. The app sends us nothing else to delete.</li>
       </ul>
