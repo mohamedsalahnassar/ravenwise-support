@@ -191,7 +191,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
   <div class="wrap">
     <article class="doc">
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective <time datetime="2026-12-29">29 December 2026</time>. Developer accounts and iCloud sync are in Ravenwise 1.1 and later.</p>
+      <p class="meta">Effective <time datetime="2026-12-31">31 December 2026</time>. Developer accounts and iCloud sync are in Ravenwise 1.1 and later; app icons and public Google Play pages in 1.2 and later.</p>
       <p>Ravenwise is an app for iPhone, iPad and Mac that follows apps on the App Store. It is made by Mohamed Salah Nassar ("we", "us"). This policy explains what happens to information when you use Ravenwise, visit this website or email us.</p>
 
       <section class="card summary" aria-labelledby="short">
@@ -199,7 +199,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
         <ul class="checks">
           <li>The app sends us no data. We have no server, no accounts, no analytics, no ads and no tracking.</li>
           <li>What Ravenwise saves is stored on your device.</li>
-          <li>To show ratings and reviews, Ravenwise requests public store data directly from Apple. Apple receives those requests. We don't.</li>
+          <li>To show ratings and reviews, Ravenwise requests public store data directly from Apple and, from version 1.2, from Google for apps you follow on Google Play. They receive those requests. We don't.</li>
           <li>Review analysis and translation run on your device.</li>
           <li>If you email us, we receive what you send.</li>
         </ul>
@@ -238,14 +238,16 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p>Ravenwise saves the following in its private storage on your device:</p>
       <ul>
         <li><strong>Your watchlist:</strong> the apps you follow and their competitors, with the App Store country for each.</li>
-        <li><strong>Public App Store data for those apps:</strong> names, developers, ratings, rating counts, versions, release notes and links to app icons. Ravenwise doesn't download the icons; it shows each app's initials instead.</li>
+        <li><strong>Public App Store data for those apps:</strong> names, developers, ratings, rating counts, versions, release notes and links to app icons. From version 1.2, Ravenwise downloads the icons to show them, also for apps in search results and top lists; earlier versions show each app's initials.</li>
+        <li><strong>Public Google Play data (from version 1.2):</strong> the same kind of information, installs and written reviews, for the apps you choose to follow there.</li>
+        <li><strong>Top lists (from version 1.2):</strong> Apple's latest top 100 for the category of each app you follow, and the app's place in it at each reading, for up to 400 days.</li>
         <li><strong>Written reviews:</strong> up to 5,000 per app, with the review ID, country, stars, title, text, date, app version, vote count and the reviewer's public nickname.</li>
         <li><strong>Results of the analysis:</strong> detected language, tags, issues, summaries, star counts, versions named in reviews, condensed release notes, translations and the insights in your inbox.</li>
         <li><strong>Dates and times:</strong> when you added an app, when Ravenwise last refreshed and analyzed it, when it took each rating reading and when it first saw a version. Ravenwise uses these for charts, for change alerts and to decide when to refresh. Rating readings are kept for up to 400 days.</li>
         <li><strong>Your choices:</strong> default country, selected markets, notification choices, refresh interval, appearance, profanity masking, translation display, rating goals, issues you marked as fixed or ignored, and the reviews and reviewers you hid.</li>
       </ul>
       <p><strong>Reviews from other markets.</strong> When you tap to read selected markets or all countries, the results are kept in memory only. They are dropped after 24 hours, when you close the app completely, or sooner if you read many apps.</p>
-      <p><strong>Temporary network files.</strong> Like most apps, Ravenwise uses iOS's standard networking, which may keep temporary copies of Apple's responses, and any cookies Apple's servers set, in the app's storage.</p>
+      <p><strong>Temporary network files.</strong> Like most apps, Ravenwise uses iOS's standard networking, which may keep temporary copies of the stores' responses, and any cookies their servers set, in the app's storage.</p>
       <p><strong>Widgets and reports.</strong> Ravenwise saves a small summary of your watchlist, such as names, ratings and the latest insight, in a folder on your device that only the app and its widgets can read. When you share a report, Ravenwise creates an image or PDF on your device, and it goes only where you send it.</p>
       <p><strong>Developer accounts (optional).</strong> If you add a key from App Store Connect or Google Cloud, Ravenwise keeps it in this device's Keychain. The key isn't synced and is never sent to us. Reviews of your own apps that Ravenwise reads with the key, and your replies, are saved with the other reviews on your device.</p>
       <p><strong>iCloud sync (optional, off until you turn it on).</strong> Your own iCloud carries the apps you follow, their competitors, your rating goals, the issues you marked as fixed or ignored, the replies you saved to use again, and each app's notification choices to your other devices. Reviews and developer keys are not included. Apple stores this for you under its own terms, and we can't see it. An app you remove is also removed on your other devices that sync. Turning sync off leaves the copy in your iCloud.</p>
@@ -256,12 +258,14 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <ul>
         <li>the iTunes Search and Lookup services at <strong>itunes.apple.com</strong>, to find apps and read their details;</li>
         <li>the customer-reviews RSS feed at <strong>itunes.apple.com</strong>, to read recent written reviews;</li>
+        <li>from version 1.2, the top-apps RSS feed at <strong>itunes.apple.com</strong>, to show an app's place in its category;</li>
       </ul>
-      <p>Ravenwise doesn't read App Store web pages.</p>
+      <p>From version 1.2 it also downloads app icons from Apple's image servers (<strong>mzstatic.com</strong>). Ravenwise doesn't read App Store web pages.</p>
+      <p><strong>From version 1.2, for Google Play:</strong> when you search, or add or follow an app's Google Play version, Ravenwise reads Google Play's public pages at <strong>play.google.com</strong> and downloads icons from Google's image servers (<strong>googleusercontent.com</strong>). Google receives the words you search for, the app's ID, the language and country you read, and your IP address, whether or not you add a developer key. For an app whose Google Play version was already on your watchlist, Ravenwise asks you first. You can turn it off for each app. Google handles these requests under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
       <p><strong>Only if you add a developer key,</strong> Ravenwise also connects to the App Store Connect API at <strong>api.appstoreconnect.apple.com</strong>, or to Google at <strong>oauth2.googleapis.com</strong> and <strong>androidpublisher.googleapis.com</strong>. It sends a short-lived sign-in token made with your key, your app's ID and, when you publish one, your reply. Published replies are public. Google handles these requests under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
-      <p>The requests contain what is needed to answer them: the words you type to find apps, the name and kind of an app when Ravenwise suggests its competitors, App Store app IDs and App Store country codes. They also name Ravenwise, its version and your main iOS version. Like any internet connection, they reveal your IP address and the time of the request. Ravenwise doesn't add your name, an account, or an advertising or device identifier.</p>
+      <p>The requests contain what is needed to answer them: the words you type to find apps, the name and kind of an app when Ravenwise suggests its competitors, app IDs, and country and language codes. They also name Ravenwise, its version and your main iOS version. Like any internet connection, they reveal your IP address and the time of the request. Ravenwise doesn't add your name, an account, or an advertising or device identifier.</p>
       <p>Requests happen when you search (also while you type, once you pause after three or more characters), when you open the screen that suggests competitors, when you add or refresh an app, when you open Ravenwise after a while, and during background refresh. Reviews from other markets are requested only when you tap to read them; Ravenwise then sends at least one request for each country you chose, which can be every country on the list.</p>
-      <p>Apple receives these requests and handles them under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We don't receive them and can't see Apple's records of them. All of them use HTTPS.</p>
+      <p>Apple handles the requests it receives under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. We don't receive any of these requests and can't see Apple's or Google's records of them. All of them use HTTPS.</p>
       <p>If you open a link from Ravenwise, such as an app's App Store listing or this website, it opens outside Ravenwise and that service's own terms apply.</p>
 
       <h2 id="ai">5. On-device analysis</h2>
@@ -296,12 +300,12 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       </ul>
 
       <h2 id="children">12. Children</h2>
-      <p>Ravenwise is a work tool for product teams, developers and app marketers. It is not directed to children. It shows public App Store reviews, which can contain crude language; Ravenwise masks profanity by default. We don't knowingly collect personal data from children.</p>
+      <p>Ravenwise is a work tool for product teams, developers and app marketers. It is not directed to children. It shows public store reviews, which can contain crude language; Ravenwise masks profanity by default. We don't knowingly collect personal data from children.</p>
 
       <h2 id="delete">13. Deleting your data</h2>
       <ul>
         <li><strong>One app:</strong> remove it from your watchlist. Its reviews, insights and competitors are deleted too.</li>
-        <li><strong>All apps:</strong> in Ravenwise, go to Settings › Delete all data. This removes every app you follow and what Ravenwise saved about it, including reviews, analysis, insights and hidden reviews. It also drops the worldwide reviews held in memory and clears the cached copies of Apple's responses. Developer keys are deleted, and if iCloud sync is on, the apps leave your other devices too. Your preferences and any cookies Apple's servers set stay. If Ravenwise ever had to set aside saved data it couldn't open, that copy stays too.</li>
+        <li><strong>All apps:</strong> in Ravenwise, go to Settings › Delete all data. This removes every app you follow and what Ravenwise saved about it, including reviews, analysis, insights and hidden reviews. It also drops the worldwide reviews held in memory and clears the cached copies of the stores' responses and app icons. Developer keys are deleted, and if iCloud sync is on, the apps leave your other devices too. Your preferences and any cookies the stores' servers set stay. If Ravenwise ever had to set aside saved data it couldn't open, that copy stays too.</li>
         <li><strong>Everything:</strong> delete the Ravenwise app. iOS removes all of its data from the device. Copies in older device backups go away when those backups are replaced or deleted.</li>
         <li><strong>Emails you sent us:</strong> write to us and ask. The app sends us nothing else to delete.</li>
       </ul>
@@ -309,7 +313,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
 
       <h2 id="rights">14. Your rights</h2>
       <p>Depending on where you live, privacy laws such as the GDPR in the European Union and the United Kingdom, or the CCPA in California, may give you rights to access, correct and delete personal data and to object to its use. To use them for emails you sent us, email us. You can also complain to your local data protection authority.</p>
-      <p>If you wrote an App Store review and have a question about it, note that Apple publishes it and we keep no copy of it on a server. To change or remove it, use the App Store.</p>
+      <p>If you wrote a store review and have a question about it, note that Apple or Google publishes it and we keep no copy of it on a server. To change or remove it, use that store.</p>
 
       <h2 id="changes">15. Changes to this policy</h2>
       <p>If we change this policy, we will update this page and the effective date at the top. If a future version of Ravenwise starts collecting data, we will update this policy and the app's App Store privacy details before that version is released.</p>
@@ -331,7 +335,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       </ul>
     </nav>
     <p>© 2026 Mohamed Salah Nassar</p>
-    <p>Ravenwise is an independent app. It is not affiliated with, endorsed by or sponsored by Apple. Apple, App Store, Apple Intelligence, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App names and reviews shown in Ravenwise belong to their owners.</p>
+    <p>Ravenwise is an independent app. It is not affiliated with, endorsed by or sponsored by Apple or Google. Google Play is a trademark of Google LLC. Apple, App Store, Apple Intelligence, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App names and reviews shown in Ravenwise belong to their owners.</p>
   </div>
 </footer>
 </body>

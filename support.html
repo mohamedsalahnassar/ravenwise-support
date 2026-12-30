@@ -234,9 +234,16 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       <p>Rating history starts when you add the app. The Releases tab lists the current version, the versions Ravenwise saw while following the app and the versions that reviews name, with estimated dates marked. It isn't a complete version history. New reviews can take a day or two to appear in the feed.</p>
 
       <h3 id="missing-data">What do the star breakdown and app tiles show, and why are there no developer replies?</h3>
-      <p>Ravenwise reads Apple's iTunes Search and Lookup services and the customer-reviews RSS feed. They don't include developers' replies or a star breakdown of all ratings, and Ravenwise doesn't read App Store web pages to get them. For your own apps, a developer key adds replies: see <a href="#replies">How do I answer reviews?</a></p>
+      <p>Ravenwise reads Apple's iTunes Search and Lookup services, the customer-reviews RSS feed and, from version 1.2, the top-apps RSS feed. They don't include developers' replies or a star breakdown of all ratings, and Ravenwise doesn't read App Store web pages to get them. For your own apps, a developer key adds replies: see <a href="#replies">How do I answer reviews?</a></p>
       <p>The star breakdown in Ravenwise counts only the written reviews it collected. Treat it as a sample: it won't add up to the store rating.</p>
-      <p>Ravenwise shows each app's initials. It doesn't download app icons, which belong to their developers.</p>
+      <p>From version 1.2, Ravenwise shows each app's store icon, which belongs to its developer. Before version 1.2 it showed the app's initials.</p>
+
+      <h3 id="two-stores">How do I follow an app on Google Play too?</h3>
+      <p>You need Ravenwise 1.2 or later. When you add an app, Ravenwise looks for its version on the other store: keep “Also track on Google Play” on. For an app you already follow, open it, tap ••• and choose Link Google Play version. If the app already had one, Ravenwise asks before it reads the public page.</p>
+      <p>Google Play keeps reviews apart by language. Open the app, tap ••• › Google Play to add up to two more languages, or to stop reading its public pages. If you added a Google Play key for the app, its reviews come from the key.</p>
+
+      <h3 id="failed-reading">Why does it say that a store couldn't be read?</h3>
+      <p>Google has no public service for this data, so Ravenwise reads Google Play's public pages. When Google changes a page, readings can stop until Ravenwise is updated. Your saved data stays. The card “Where the numbers come from”, at the end of an app's Summary, says when each store was last read and what went wrong.</p>
 
       <h3 id="replies">How do I answer reviews?</h3>
       <p>You need Ravenwise 1.1 or later. Go to Settings › Developer accounts and add a key from your own account. For the App Store, create a key with the Customer Support role in App Store Connect under Users and Access › Integrations. For Google Play, create a service account in Google Cloud and allow it to reply to reviews in Play Console. Then open your app, go to Reviews and tap Replies.</p>
@@ -254,8 +261,11 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       </ol>
       <p>The first read takes at most the 50 newest written reviews from each country. Where there are more, Read deeper goes further, up to the feed's limit of 500. Ravenwise tells you which countries couldn't be read, so "worldwide" means the countries it read and not every review ever written. Results are kept for up to 24 hours while Ravenwise stays open, and you can read the same markets again after about an hour.</p>
 
+      <h3 id="category">Where does the place in a category come from?</h3>
+      <p>From version 1.2, an app's Summary shows its place in Apple's own top 100 for its category and country, free or paid, with the apps around it. The list and its order are Apple's. An app further down has no place, and Google Play publishes no list Ravenwise can read. Ravenwise reads the list again at most once an hour. To be told when the place changes, or only when it moves by 3, 5 or 10, open the app, tap ••• and choose Notifications.</p>
+
       <h3 id="competitors">How are competitors compared?</h3>
-      <p>Competitors are listed alphabetically beside your app, each with the published rating from its own App Store country. Ravenwise doesn't rank apps. It reads competitors' ratings and release notes, not their reviews.</p>
+      <p>Competitors are listed alphabetically beside your app, each with the published rating from its own App Store country. Ravenwise doesn't rank apps itself. It reads competitors' ratings and release notes, not their reviews.</p>
 
       <p>To add them, open your app, go to Competitors and tap Add competitors. Ravenwise 1.1 suggests similar apps from the App Store search of the country you choose. Pick as many as you like, search for any that are missing, then add them all at once.</p>
 
@@ -325,7 +335,7 @@ V1000 H0 Z"/><circle cx="513" cy="214" r="28" fill="url(#gold)"/></g>
       </ul>
     </nav>
     <p>© 2026 Mohamed Salah Nassar</p>
-    <p>Ravenwise is an independent app. It is not affiliated with, endorsed by or sponsored by Apple. Apple, App Store, Apple Intelligence, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App names and reviews shown in Ravenwise belong to their owners.</p>
+    <p>Ravenwise is an independent app. It is not affiliated with, endorsed by or sponsored by Apple or Google. Google Play is a trademark of Google LLC. Apple, App Store, Apple Intelligence, iPhone, iPad and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App names and reviews shown in Ravenwise belong to their owners.</p>
   </div>
 </footer>
 </body>
